@@ -1,0 +1,446 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.01,0:00:11.17,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:00:11.25,0:00:12.65,Default,,0,0,0,,[Qunfire]
+Dialogue: 0,0:00:12.73,0:00:13.69,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:00:13.77,0:00:15.33,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:00:15.41,0:00:17.13,Default,,0,0,0,,Boom. Yeah.
+Dialogue: 0,0:00:17.21,0:00:18.37,Default,,0,0,0,,Woo-hoo!
+Dialogue: 0,0:00:18.45,0:00:19.57,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:00:19.65,0:00:21.17,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:00:21.25,0:00:22.37,Default,,0,0,0,,[Zapping]
+Dialogue: 0,0:00:22.45,0:00:24.05,Default,,0,0,0,,[screams]
+Dialogue: 0,0:00:26.05,0:00:27.97,Default,,0,0,0,,That's right, run and hide.
+Dialogue: 0,0:00:28.05,0:00:30.65,Default,,0,0,0,,The streets belong\Nto Johnny Rancid.
+Dialogue: 0,0:00:30.73,0:00:31.85,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:00:34.17,0:00:36.73,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:00:36.81,0:00:38.65,Default,,0,0,0,,End of the road, Johnny.
+Dialogue: 0,0:00:38.73,0:00:42.77,Default,,0,0,0,,Robin, a little birdie name\Nfor a little birdie boy.
+Dialogue: 0,0:00:42.85,0:00:44.09,Default,,0,0,0,,You can't stop me.
+Dialogue: 0,0:00:45.61,0:00:47.21,Default,,0,0,0,,You can't even catch me.
+Dialogue: 0,0:00:48.25,0:00:50.05,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:00:50.53,0:00:52.61,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:00:57.17,0:00:59.37,Default,,0,0,0,,[Zapping]
+Dialogue: 0,0:01:02.21,0:01:03.45,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:01:04.61,0:01:09.01,Default,,0,0,0,,Aw. Did big bad Johnny break\Nthe birdie's favorite toy?
+Dialogue: 0,0:01:09.33,0:01:10.41,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:01:14.49,0:01:15.61,Default,,0,0,0,,[tires screech]
+Dialogue: 0,0:01:17.37,0:01:19.21,Default,,0,0,0,,[Zapping]
+Dialogue: 0,0:01:20.93,0:01:22.25,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:01:25.09,0:01:26.61,Default,,0,0,0,,[thud]
+Dialogue: 0,0:01:27.89,0:01:29.13,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:01:29.65,0:01:31.45,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:01:32.93,0:01:35.29,Default,,0,0,0,,Looks like you still need\Ntraining wheels.
+Dialogue: 0,0:01:37.93,0:01:38.97,Default,,0,0,0,,[Qrowls]
+Dialogue: 0,0:01:39.05,0:01:41.01,Default,,0,0,0,,[thunder rumbles]
+Dialogue: 0,0:01:47.17,0:01:48.29,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:01:52.89,0:01:54.61,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:01:55.81,0:01:58.09,Default,,0,0,0,,You can't fight,\Nyou can't ride
+Dialogue: 0,0:01:58.17,0:01:59.69,Default,,0,0,0,,and you can't win.
+Dialogue: 0,0:02:00.77,0:02:03.57,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:02:06.41,0:02:09.01,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:02:09.09,0:02:10.21,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:02:15.77,0:02:17.09,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:02:17.17,0:02:20.73,Default,,0,0,0,,Face it, bird boy,\Nyou're just a stupid little kid.
+Dialogue: 0,0:02:22.49,0:02:23.61,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:02:27.97,0:02:29.09,Default,,0,0,0,,[thunder rumbles]
+Dialogue: 0,0:02:30.45,0:02:33.25,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:02:36.89,0:02:38.01,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:02:38.09,0:02:39.81,Default,,0,0,0,,[Johnny laughs]
+Dialogue: 0,0:02:45.97,0:02:48.69,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:02:48.77,0:02:50.21,Default,,0,0,0,,[singing in Japanese]
+Dialogue: 0,0:02:53.29,0:02:54.41,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:02:54.49,0:02:56.33,Default,,0,0,0,,[singing in Japanese]
+Dialogue: 0,0:02:58.77,0:03:00.01,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:03:00.09,0:03:02.89,Default,,0,0,0,,[singing in Japanese]
+Dialogue: 0,0:03:09.97,0:03:11.69,Default,,0,0,0,,IJ' Teen titans go IJ'
+Dialogue: 0,0:03:13.81,0:03:15.89,Default,,0,0,0,,[singing in Japanese]
+Dialogue: 0,0:03:18.21,0:03:19.37,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:03:19.45,0:03:21.49,Default,,0,0,0,,[singing in Japanese]
+Dialogue: 0,0:03:23.89,0:03:25.25,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:03:25.33,0:03:27.21,Default,,0,0,0,,[singing in Japanese]
+Dialogue: 0,0:03:34.93,0:03:36.89,Default,,0,0,0,,IJ' Teen titans go IJ'
+Dialogue: 0,0:03:38.85,0:03:41.21,Default,,0,0,0,,IJ' One two three four go {\i1}H'{\i0}
+Dialogue: 0,0:03:41.29,0:03:42.37,Default,,0,0,0,,IJ' Teen Titans NH'
+Dialogue: 0,0:03:48.21,0:03:50.57,Default,,0,0,0,,[Raven] I've reduced the injury\Nto a minor fracture,
+Dialogue: 0,0:03:50.65,0:03:53.45,Default,,0,0,0,,but you're still gonna need\Nthat cast for a few weeks.
+Dialogue: 0,0:03:53.53,0:03:55.09,Default,,0,0,0,,[groans]\NI don't believe this.
+Dialogue: 0,0:03:55.17,0:03:57.33,Default,,0,0,0,,How could I make\Nsuch a stupid mistake?
+Dialogue: 0,0:03:57.41,0:04:00.65,Default,,0,0,0,,Please, no more Robin\Nyelling at Robin.
+Dialogue: 0,0:04:00.73,0:04:02.53,Default,,0,0,0,,Yeah, man,\Nstop kicking yourself.
+Dialogue: 0,0:04:02.61,0:04:04.09,Default,,0,0,0,,Accidents happen.
+Dialogue: 0,0:04:04.17,0:04:05.89,Default,,0,0,0,,Not to me they don't.
+Dialogue: 0,0:04:06.33,0:04:08.45,Default,,0,0,0,,Dude, I knowjust how\Nto cheer you up.
+Dialogue: 0,0:04:08.53,0:04:10.17,Default,,0,0,0,,We all have to sign your...
+Dialogue: 0,0:04:11.57,0:04:12.89,Default,,0,0,0,,Or not.
+Dialogue: 0,0:04:14.85,0:04:16.41,Default,,0,0,0,,Look, guys,\Nthanks for the concern, but--
+Dialogue: 0,0:04:16.49,0:04:17.89,Default,,0,0,0,,[all]\NNQ!
+Dialogue: 0,0:04:17.97,0:04:19.37,Default,,0,0,0,,You are in no condition
+Dialogue: 0,0:04:19.45,0:04:22.05,Default,,0,0,0,,to continue pursuing\Nthe Johnny Rancid.
+Dialogue: 0,0:04:22.13,0:04:23.97,Default,,0,0,0,,I know. I was just reaching\Nfor the remote.
+Dialogue: 0,0:04:24.05,0:04:25.01,Default,,0,0,0,,You mean...
+Dialogue: 0,0:04:25.09,0:04:26.89,Default,,0,0,0,,You're not gonna be\Nall crazy determined?
+Dialogue: 0,0:04:26.97,0:04:29.73,Default,,0,0,0,,And insist that you are fine\Nwhen you clearly are not?
+Dialogue: 0,0:04:29.81,0:04:31.81,Default,,0,0,0,,And yell at us for trying\Nto make you stay home?
+Dialogue: 0,0:04:32.25,0:04:34.41,Default,,0,0,0,,You guys can handle\NRancid without me.
+Dialogue: 0,0:04:34.49,0:04:37.17,Default,,0,0,0,,With this on my arm,\NI'd probably just mess up again.
+Dialogue: 0,0:04:37.25,0:04:38.81,Default,,0,0,0,,Go. Take him down.
+Dialogue: 0,0:04:38.89,0:04:39.97,Default,,0,0,0,,I'll be just fine by my...
+Dialogue: 0,0:04:40.05,0:04:41.25,Default,,0,0,0,,{beep}\N_Huh?
+Dialogue: 0,0:04:41.97,0:04:43.17,Default,,0,0,0,,-Dude!\N-Robin?
+Dialogue: 0,0:04:43.25,0:04:44.77,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:04:44.85,0:04:48.17,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:04:48.25,0:04:49.45,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:04:49.53,0:04:50.77,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:04:52.93,0:04:54.97,Default,,0,0,0,,Yay! I made it!
+Dialogue: 0,0:04:55.05,0:04:57.65,Default,,0,0,0,,Robin, hi!
+Dialogue: 0,0:04:57.73,0:04:59.25,Default,,0,0,0,,Didn't see that coming.
+Dialogue: 0,0:05:00.37,0:05:01.65,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:05:01.73,0:05:04.13,Default,,0,0,0,,I'm, uh, I'm you!
+Dialogue: 0,0:05:05.85,0:05:08.13,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:05:08.21,0:05:09.85,Default,,0,0,0,,[Cyborg]\NDNA is identical.
+Dialogue: 0,0:05:09.93,0:05:12.05,Default,,0,0,0,,Little dude was right.\NHe really is you.
+Dialogue: 0,0:05:12.13,0:05:15.09,Default,,0,0,0,,We're DNA buddies! Yay!
+Dialogue: 0,0:05:15.17,0:05:16.77,Default,,0,0,0,,Whoo-hoo-hoo-hoo!
+Dialogue: 0,0:05:16.85,0:05:18.29,Default,,0,0,0,,Aha-ha-ha!
+Dialogue: 0,0:05:18.37,0:05:19.85,Default,,0,0,0,,You've got to be kidding.
+Dialogue: 0,0:05:19.93,0:05:21.05,Default,,0,0,0,,[indistinct singing]
+Dialogue: 0,0:05:21.13,0:05:22.29,Default,,0,0,0,,Wow! Look in here.
+Dialogue: 0,0:05:22.37,0:05:23.73,Default,,0,0,0,,Cool!
+Dialogue: 0,0:05:23.81,0:05:25.73,Default,,0,0,0,,Open, close.\NOpen, close.
+Dialogue: 0,0:05:25.81,0:05:27.01,Default,,0,0,0,,Open, close.\N0pen--
+Dialogue: 0,0:05:27.09,0:05:28.69,Default,,0,0,0,,Hey, you're makin' a mess.
+Dialogue: 0,0:05:28.77,0:05:30.33,Default,,0,0,0,,[laughs]\NWhoa!
+Dialogue: 0,0:05:31.01,0:05:32.73,Default,,0,0,0,,[chomp]
+Dialogue: 0,0:05:32.81,0:05:33.77,Default,,0,0,0,,[blows raspberry]
+Dialogue: 0,0:05:33.85,0:05:35.05,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:05:35.93,0:05:38.33,Default,,0,0,0,,The book of Azar is not a toy.
+Dialogue: 0,0:05:38.77,0:05:40.37,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:05:40.45,0:05:42.05,Default,,0,0,0,,Well, if someone\Nwas trying to clone me,
+Dialogue: 0,0:05:42.13,0:05:43.69,Default,,0,0,0,,they didn't do\Na very good job.
+Dialogue: 0,0:05:43.77,0:05:45.09,Default,,0,0,0,,No, not a clone.
+Dialogue: 0,0:05:45.17,0:05:48.57,Default,,0,0,0,,I'm you, another you\Nfrom another Universe.
+Dialogue: 0,0:05:50.29,0:05:51.25,Default,,0,0,0,,Look!
+Dialogue: 0,0:05:53.77,0:05:56.29,Default,,0,0,0,,All the way\Nfrom dimension 498,
+Dialogue: 0,0:05:56.37,0:06:00.53,Default,,0,0,0,,Robin's double, DNA buddy\Nand number one fan...
+Dialogue: 0,0:06:01.61,0:06:04.33,Default,,0,0,0,,...Nosyarg Kcid!
+Dialogue: 0,0:06:06.05,0:06:09.69,Default,,0,0,0,,Welcome to our Universe,\Nsmall, amusing doppelganger.
+Dialogue: 0,0:06:09.77,0:06:10.97,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:06:11.05,0:06:12.57,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:06:13.05,0:06:17.29,Default,,0,0,0,,Yeah, nice to meet you,\Nnosy, nuzzy, uh...
+Dialogue: 0,0:06:17.37,0:06:20.57,Default,,0,0,0,,[laughs] Uh, maybe we should\Njust call you Larry.
+Dialogue: 0,0:06:21.09,0:06:22.53,Default,,0,0,0,,My name is Larry now!
+Dialogue: 0,0:06:22.61,0:06:23.93,Default,,0,0,0,,Yay!
+Dialogue: 0,0:06:26.49,0:06:27.69,Default,,0,0,0,,Larry. Larry.
+Dialogue: 0,0:06:27.77,0:06:29.97,Default,,0,0,0,,Larry. Larry. Larry!
+Dialogue: 0,0:06:30.05,0:06:31.29,Default,,0,0,0,,Mr. Larry.
+Dialogue: 0,0:06:31.37,0:06:32.73,Default,,0,0,0,,Larry. Hey, Larry.
+Dialogue: 0,0:06:32.81,0:06:34.77,Default,,0,0,0,,Hi, how you doin', Larry?\NLarry!
+Dialogue: 0,0:06:34.85,0:06:36.81,Default,,0,0,0,,[French accent]\NLarry. [smooching]
+Dialogue: 0,0:06:37.93,0:06:39.25,Default,,0,0,0,,Larry! Hey, La"!!-
+Dialogue: 0,0:06:39.33,0:06:40.77,Default,,0,0,0,,Hi. How you doing, Larry?
+Dialogue: 0,0:06:40.85,0:06:42.41,Default,,0,0,0,,Larry! Larry, Larry, Larry,\NLarry, Larry!
+Dialogue: 0,0:06:42.49,0:06:43.41,Default,,0,0,0,,La Ia la la!
+Dialogue: 0,0:06:43.49,0:06:44.45,Default,,0,0,0,,La-Ia-la-Larry!
+Dialogue: 0,0:06:44.53,0:06:46.41,Default,,0,0,0,,Larry, Larry, Larry, Larry.
+Dialogue: 0,0:06:46.49,0:06:47.73,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:06:47.81,0:06:50.29,Default,,0,0,0,,Um, how do you do\Nall that stuff you did?
+Dialogue: 0,0:06:51.97,0:06:53.37,Default,,0,0,0,,Magic finger.
+Dialogue: 0,0:06:53.45,0:06:55.17,Default,,0,0,0,,Bends the rules of reality.
+Dialogue: 0,0:06:59.13,0:07:00.77,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:07:01.25,0:07:04.21,Default,,0,0,0,,See, Robin's universe\Nis here and Larry's is here.
+Dialogue: 0,0:07:04.29,0:07:06.61,Default,,0,0,0,,{\i1}And I bend the rules\Nso I can watch my hero Robin{\i0}
+Dialogue: 0,0:07:06.69,0:07:08.25,Default,,0,0,0,,{\i1}beat the bad guys\Nall the time.{\i0}
+Dialogue: 0,0:07:08.33,0:07:10.97,Default,,0,0,0,,{\i1}But when he got hurt,\NI knew Larry could help,{\i0}
+Dialogue: 0,0:07:11.05,0:07:12.81,Default,,0,0,0,,{\i1}so I decided to pop over.{\i0}
+Dialogue: 0,0:07:13.57,0:07:16.57,Default,,0,0,0,,{\i1}But I goofed and popped over\Ninside your noggin.{\i0}
+Dialogue: 0,0:07:16.65,0:07:18.13,Default,,0,0,0,,Oops.
+Dialogue: 0,0:07:18.21,0:07:19.65,Default,,0,0,0,,Yeah. Oops.
+Dialogue: 0,0:07:19.73,0:07:22.69,Default,,0,0,0,,Alternate dimensions?\NBending realities?
+Dialogue: 0,0:07:22.77,0:07:23.97,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:07:24.05,0:07:26.33,Default,,0,0,0,,All this science\Nis hurting my brain.
+Dialogue: 0,0:07:28.33,0:07:30.17,Default,,0,0,0,,Huh?
+Dialogue: 0,0:07:30.25,0:07:31.25,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:07:31.33,0:07:33.45,Default,,0,0,0,,See?\NLarry's here to help.
+Dialogue: 0,0:07:33.53,0:07:35.09,Default,,0,0,0,,Now watch me fix up\Nthat arm.
+Dialogue: 0,0:07:36.37,0:07:37.37,Default,,0,0,0,,Oops.
+Dialogue: 0,0:07:37.45,0:07:38.85,Default,,0,0,0,,[alarm blaring]
+Dialogue: 0,0:07:38.93,0:07:40.33,Default,,0,0,0,,Johnny Rancid, downtown.
+Dialogue: 0,0:07:41.45,0:07:42.57,Default,,0,0,0,,Just go.
+Dialogue: 0,0:07:48.25,0:07:49.89,Default,,0,0,0,,That is how we boil water.
+Dialogue: 0,0:07:52.77,0:07:54.01,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:07:54.77,0:07:57.57,Default,,0,0,0,,[all moan]
+Dialogue: 0,0:07:59.37,0:08:00.81,Default,,0,0,0,,[crowd cheering]
+Dialogue: 0,0:08:00.89,0:08:02.01,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:08:02.09,0:08:03.21,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:08:05.13,0:08:07.77,Default,,0,0,0,,[Larry]\NOops! Oops! Oops!
+Dialogue: 0,0:08:07.85,0:08:11.05,Default,,0,0,0,,Oops! Oops! Oops!
+Dialogue: 0,0:08:11.13,0:08:12.25,Default,,0,0,0,,Yay!
+Dialogue: 0,0:08:12.33,0:08:13.41,Default,,0,0,0,,'Kay, this time
+Dialogue: 0,0:08:13.49,0:08:14.97,Default,,0,0,0,,I'll fix it up just right.
+Dialogue: 0,0:08:15.33,0:08:17.37,Default,,0,0,0,,Let's just let it heal\Non its own.
+Dialogue: 0,0:08:18.73,0:08:21.05,Default,,0,0,0,,Hey, wanna check in with the team\Non your communicator?
+Dialogue: 0,0:08:21.49,0:08:22.85,Default,,0,0,0,,They're fine.
+Dialogue: 0,0:08:22.93,0:08:25.89,Default,,0,0,0,,Ooh! I bet you wanna monitor\Nthe mission by computer.
+Dialogue: 0,0:08:25.97,0:08:26.93,Default,,0,0,0,,Not really.
+Dialogue: 0,0:08:27.01,0:08:29.05,Default,,0,0,0,,Oh, then don't you wanna\Npatch up your R-cycle?
+Dialogue: 0,0:08:29.13,0:08:30.09,Default,,0,0,0,,No, thanks.
+Dialogue: 0,0:08:30.17,0:08:31.49,Default,,0,0,0,,-Wanna work out?\N-No.
+Dialogue: 0,0:08:31.57,0:08:33.17,Default,,0,0,0,,-C|ean your utility belt?\N-No.
+Dialogue: 0,0:08:33.25,0:08:35.29,Default,,0,0,0,,Alphabetize your crime files?
+Dialogue: 0,0:08:35.73,0:08:37.21,Default,,0,0,0,,[Larry] Polish your boomerangs?\NIron your cape?
+Dialogue: 0,0:08:39.21,0:08:40.65,Default,,0,0,0,,No!No!No!
+Dialogue: 0,0:08:42.21,0:08:44.45,Default,,0,0,0,,Just let me fix your arm,\Nplease?
+Dialogue: 0,0:08:44.53,0:08:45.77,Default,,0,0,0,,-You'll feel all...\N-No!
+Dialogue: 0,0:08:45.85,0:08:47.37,Default,,0,0,0,,[grunts]\NCut it out!
+Dialogue: 0,0:08:47.45,0:08:48.65,Default,,0,0,0,,Get that thing away from me.
+Dialogue: 0,0:08:48.73,0:08:49.77,Default,,0,0,0,,Come on! Ow!
+Dialogue: 0,0:08:50.17,0:08:52.05,Default,,0,0,0,,-[Robin] Larry! Aw!\N-[Larry] Let me help. Let me help.
+Dialogue: 0,0:08:52.13,0:08:53.53,Default,,0,0,0,,[Robin]\NLeave me alone!
+Dialogue: 0,0:08:53.61,0:08:55.01,Default,,0,0,0,,[Larry shouts]
+Dialogue: 0,0:08:55.09,0:08:56.73,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:08:58.45,0:09:00.17,Default,,0,0,0,,[crackles]
+Dialogue: 0,0:09:00.73,0:09:01.97,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:09:02.05,0:09:03.01,Default,,0,0,0,,Oops.
+Dialogue: 0,0:09:03.09,0:09:04.93,Default,,0,0,0,,[crackling]
+Dialogue: 0,0:09:07.77,0:09:09.13,Default,,0,0,0,,Big oops.
+Dialogue: 0,0:09:12.09,0:09:14.89,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:09:23.53,0:09:25.69,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:09:25.77,0:09:28.57,Default,,0,0,0,,[Zapping]
+Dialogue: 0,0:09:31.21,0:09:33.09,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:09:34.85,0:09:35.85,Default,,0,0,0,,Titans!
+Dialogue: 0,0:09:35.93,0:09:37.01,Default,,0,0,0,,Wha--?
+Dialogue: 0,0:09:41.69,0:09:43.13,Default,,0,0,0,,That can't be good.
+Dialogue: 0,0:09:45.65,0:09:48.45,Default,,0,0,0,,[all groan]
+Dialogue: 0,0:09:49.33,0:09:51.05,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:09:52.45,0:09:54.37,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:09:56.05,0:09:57.41,Default,,0,0,0,,[birds chirping]
+Dialogue: 0,0:09:59.97,0:10:01.57,Default,,0,0,0,,Uh, why does the entire world
+Dialogue: 0,0:10:01.65,0:10:03.53,Default,,0,0,0,,look like it belongs\Non my grandma's fridge?
+Dialogue: 0,0:10:04.69,0:10:06.01,Default,,0,0,0,,This is bad.
+Dialogue: 0,0:10:08.21,0:10:11.01,Default,,0,0,0,,[muffled screaming]
+Dialogue: 0,0:10:16.53,0:10:18.73,Default,,0,0,0,,Okay, so it's not all bad.
+Dialogue: 0,0:10:18.81,0:10:19.93,Default,,0,0,0,,[electricity crackles]
+Dialogue: 0,0:10:21.85,0:10:24.45,Default,,0,0,0,,[Raven voice] Somebody please\Ntell me what's going on?
+Dialogue: 0,0:10:24.53,0:10:25.97,Default,,0,0,0,,[distant whistling]
+Dialogue: 0,0:10:26.29,0:10:29.09,Default,,0,0,0,,[both scream]
+Dialogue: 0,0:10:31.17,0:10:32.37,Default,,0,0,0,,[screams]
+Dialogue: 0,0:10:32.45,0:10:33.53,Default,,0,0,0,,[crash]
+Dialogue: 0,0:10:35.09,0:10:36.41,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:10:36.49,0:10:37.73,Default,,0,0,0,,We're still alive! Yay!
+Dialogue: 0,0:10:37.81,0:10:38.89,Default,,0,0,0,,[splat]
+Dialogue: 0,0:10:40.57,0:10:42.61,Default,,0,0,0,,-Robin!\N-What happened?
+Dialogue: 0,0:10:42.69,0:10:44.01,Default,,0,0,0,,Yeah, what happened?
+Dialogue: 0,0:10:45.13,0:10:46.73,Default,,0,0,0,,Remember how I can bend reality?
+Dialogue: 0,0:10:46.81,0:10:49.81,Default,,0,0,0,,Well, when you pushed me,\Nwe kind of broke it.
+Dialogue: 0,0:10:49.89,0:10:51.33,Default,,0,0,0,,You broke reality?
+Dialogue: 0,0:10:51.41,0:10:53.45,Default,,0,0,0,,We did. Together.\NOops.
+Dialogue: 0,0:10:53.53,0:10:55.85,Default,,0,0,0,,-Fix it. Now.\N-Can't.
+Dialogue: 0,0:10:55.93,0:10:57.53,Default,,0,0,0,,[chuckles]\NMagic finger's broke, too.
+Dialogue: 0,0:10:57.61,0:10:58.97,Default,,0,0,0,,[crackling]
+Dialogue: 0,0:11:00.61,0:11:01.85,Default,,0,0,0,,Raven, fix his finger.
+Dialogue: 0,0:11:03.97,0:11:05.41,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:11:05.49,0:11:06.89,Default,,0,0,0,,[Cyborg voice]\NNot a good idea.
+Dialogue: 0,0:11:06.97,0:11:08.49,Default,,0,0,0,,Mixing my powers\Nwith his could destroy
+Dialogue: 0,0:11:08.57,0:11:11.13,Default,,0,0,0,,the dimensional boundaries\Nand nullify all existence.
+Dialogue: 0,0:11:11.21,0:11:13.33,Default,,0,0,0,,[Raven voice] Who cares?\Nljust want my mouth back.
+Dialogue: 0,0:11:13.41,0:11:14.85,Default,,0,0,0,,No problem. No problem.
+Dialogue: 0,0:11:14.93,0:11:18.65,Default,,0,0,0,,If anybody can fix reality,\Nit's my hero Robin.
+Dialogue: 0,0:11:18.73,0:11:20.21,Default,,0,0,0,,What makes you think\NI can fix it?
+Dialogue: 0,0:11:20.29,0:11:22.65,Default,,0,0,0,,I don't even understand\Nhow we broke it.
+Dialogue: 0,0:11:22.73,0:11:25.29,Default,,0,0,0,,[Starfire voice] Well, somebody's\Ngot to clean up this mess.
+Dialogue: 0,0:11:25.37,0:11:26.61,Default,,0,0,0,,Come on, y'all.
+Dialogue: 0,0:11:27.21,0:11:28.77,Default,,0,0,0,,We're headin' for Titans Tower.
+Dialogue: 0,0:11:30.77,0:11:32.61,Default,,0,0,0,,[muffled screaming]
+Dialogue: 0,0:11:34.29,0:11:37.01,Default,,0,0,0,,Robin, you are feeling okay?
+Dialogue: 0,0:11:37.09,0:11:38.61,Default,,0,0,0,,The universe is falling apart
+Dialogue: 0,0:11:38.69,0:11:40.85,Default,,0,0,0,,because I made\Nanother stupid mistake.
+Dialogue: 0,0:11:40.93,0:11:42.01,Default,,0,0,0,,How would you feel?
+Dialogue: 0,0:11:42.09,0:11:43.53,Default,,0,0,0,,Hey, DNA buddy, look!
+Dialogue: 0,0:11:43.61,0:11:45.73,Default,,0,0,0,,Now we're cast buddies, too.
+Dialogue: 0,0:11:45.81,0:11:46.77,Default,,0,0,0,,Yay.
+Dialogue: 0,0:11:48.53,0:11:50.05,Default,,0,0,0,,[all scream]
+Dialogue: 0,0:11:50.13,0:11:51.53,Default,,0,0,0,,He") us!
+Dialogue: 0,0:11:55.09,0:11:56.29,Default,,0,0,0,,[barking]
+Dialogue: 0,0:11:59.57,0:12:01.89,Default,,0,0,0,,[all scream]
+Dialogue: 0,0:12:01.97,0:12:03.09,Default,,0,0,0,,[Qrowls]
+Dialogue: 0,0:12:04.73,0:12:06.29,Default,,0,0,0,,[muffled screaming]
+Dialogue: 0,0:12:12.77,0:12:13.85,Default,,0,0,0,,Yay!
+Dialogue: 0,0:12:13.93,0:12:16.53,Default,,0,0,0,,And I betcha Robin's\Nalready got a super smart plan
+Dialogue: 0,0:12:16.61,0:12:18.29,Default,,0,0,0,,for what to do\Nwhen we get there.
+Dialogue: 0,0:12:18.37,0:12:19.69,Default,,0,0,0,,I'm just hoping we get there
+Dialogue: 0,0:12:19.77,0:12:21.73,Default,,0,0,0,,before we all\Ngo completely insane.
+Dialogue: 0,0:12:21.81,0:12:23.05,Default,,0,0,0,,Ditto.
+Dialogue: 0,0:12:23.13,0:12:25.37,Default,,0,0,0,,Do not despair.\NOur goal is in sight.
+Dialogue: 0,0:12:25.45,0:12:27.21,Default,,0,0,0,,The journey cannot last\Nmuch longer.
+Dialogue: 0,0:12:30.01,0:12:31.29,Default,,0,0,0,,[muffled screaming]
+Dialogue: 0,0:12:31.37,0:12:33.65,Default,,0,0,0,,[all screaming]
+Dialogue: 0,0:12:33.73,0:12:36.05,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:12:36.53,0:12:39.01,Default,,0,0,0,,Actually, this could take\Na while.
+Dialogue: 0,0:12:39.09,0:12:41.89,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:12:48.05,0:12:49.97,Default,,0,0,0,,[creature growling]
+Dialogue: 0,0:12:51.25,0:12:52.37,Default,,0,0,0,,[muffled scream]
+Dialogue: 0,0:12:53.49,0:12:56.29,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:12:59.65,0:13:00.77,Default,,0,0,0,,[growling]
+Dialogue: 0,0:13:11.89,0:13:13.09,Default,,0,0,0,,Yay!
+Dialogue: 0,0:13:16.37,0:13:17.93,Default,,0,0,0,,[Qrowls]
+Dialogue: 0,0:13:18.85,0:13:21.65,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:13:32.29,0:13:33.41,Default,,0,0,0,,[thud]
+Dialogue: 0,0:13:38.69,0:13:39.89,Default,,0,0,0,,[thud]
+Dialogue: 0,0:13:40.77,0:13:43.49,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:13:45.33,0:13:46.97,Default,,0,0,0,,[Splash]
+Dialogue: 0,0:13:47.05,0:13:49.85,Default,,0,0,0,,[bubbling]
+Dialogue: 0,0:13:56.29,0:13:57.41,Default,,0,0,0,,[bubbling]
+Dialogue: 0,0:14:01.49,0:14:02.45,Default,,0,0,0,,[belches]
+Dialogue: 0,0:14:12.41,0:14:14.01,Default,,0,0,0,,Yay! We made it.
+Dialogue: 0,0:14:14.09,0:14:16.29,Default,,0,0,0,,Now Robin can save\Nthe Universe.
+Dialogue: 0,0:14:21.33,0:14:22.73,Default,,0,0,0,,Beast Boy, wonderful!
+Dialogue: 0,0:14:22.81,0:14:24.45,Default,,0,0,0,,You have recaptured\Nyour mouth.
+Dialogue: 0,0:14:25.01,0:14:27.65,Default,,0,0,0,,Yeah, but I think\Nhe put it on backwards.
+Dialogue: 0,0:14:27.73,0:14:30.13,Default,,0,0,0,,[speaking backwards]
+Dialogue: 0,0:14:33.37,0:14:34.61,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:14:34.69,0:14:35.73,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:14:35.81,0:14:37.17,Default,,0,0,0,,[blowing raspberry]
+Dialogue: 0,0:14:37.25,0:14:38.77,Default,,0,0,0,,I knew something like that\Nwas gonna happen.
+Dialogue: 0,0:14:38.85,0:14:40.69,Default,,0,0,0,,[eagle whistles]
+Dialogue: 0,0:14:46.45,0:14:49.09,Default,,0,0,0,,[speaking backwards]
+Dialogue: 0,0:14:51.01,0:14:52.29,Default,,0,0,0,,[Cybwg]\NSo how do we close it?
+Dialogue: 0,0:14:52.37,0:14:53.49,Default,,0,0,0,,You don't.
+Dialogue: 0,0:14:53.97,0:14:56.77,Default,,0,0,0,,Whatever this thing is,\Nit controls the city.
+Dialogue: 0,0:14:56.85,0:14:59.77,Default,,0,0,0,,And now the city\Nbelongs to Johnny Rancid.
+Dialogue: 0,0:15:01.81,0:15:03.21,Default,,0,0,0,,No!
+Dialogue: 0,0:15:03.29,0:15:04.97,Default,,0,0,0,,[Qrowls]
+Dialogue: 0,0:15:11.53,0:15:12.73,Default,,0,0,0,,Bird boy!
+Dialogue: 0,0:15:12.81,0:15:15.05,Default,,0,0,0,,Ready for me to clip\Nyour other wing?
+Dialogue: 0,0:15:20.93,0:15:23.73,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:15:28.81,0:15:31.57,Default,,0,0,0,,Cool. Uh, I mean, oops.
+Dialogue: 0,0:15:33.85,0:15:35.37,Default,,0,0,0,,Your city is mine.
+Dialogue: 0,0:15:35.45,0:15:37.13,Default,,0,0,0,,Your reality is mine.
+Dialogue: 0,0:15:37.21,0:15:40.01,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:15:41.01,0:15:42.01,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:15:43.25,0:15:44.57,Default,,0,0,0,,Titans, go!
+Dialogue: 0,0:15:47.77,0:15:49.17,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:15:49.25,0:15:52.37,Default,,0,0,0,,Come on, bird boy.\NLet's see if you can fly.
+Dialogue: 0,0:15:55.89,0:15:57.41,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:15:59.77,0:16:01.13,Default,,0,0,0,,[Zapping]
+Dialogue: 0,0:16:01.21,0:16:02.93,Default,,0,0,0,,[screams]
+Dialogue: 0,0:16:03.01,0:16:04.13,Default,,0,0,0,,[Splash]
+Dialogue: 0,0:16:04.21,0:16:05.89,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:16:13.53,0:16:14.53,Default,,0,0,0,,[spitting]
+Dialogue: 0,0:16:14.61,0:16:15.73,Default,,0,0,0,,[splat]
+Dialogue: 0,0:16:17.65,0:16:20.85,Default,,0,0,0,,[speaking backwards]
+Dialogue: 0,0:16:20.93,0:16:23.57,Default,,0,0,0,,[explosions]
+Dialogue: 0,0:16:23.65,0:16:25.25,Default,,0,0,0,,[thunder rumbles]
+Dialogue: 0,0:16:26.65,0:16:27.73,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:16:27.81,0:16:29.89,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:16:31.17,0:16:32.61,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:16:35.25,0:16:36.69,Default,,0,0,0,,You want dark?
+Dialogue: 0,0:16:36.77,0:16:38.77,Default,,0,0,0,,I'll give you dark.
+Dialogue: 0,0:16:38.85,0:16:41.09,Default,,0,0,0,,Azarath Metrion Zinthos!
+Dialogue: 0,0:16:43.05,0:16:45.53,Default,,0,0,0,,[Zapping]
+Dialogue: 0,0:16:45.61,0:16:48.09,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:16:50.89,0:16:52.49,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:16:52.57,0:16:54.21,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:16:55.05,0:16:57.01,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:16:57.89,0:16:59.25,Default,,0,0,0,,[Splash]
+Dialogue: 0,0:16:59.33,0:17:01.01,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:17:01.09,0:17:02.21,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:02.85,0:17:04.33,Default,,0,0,0,,Boom
+Dialogue: 0,0:17:04.41,0:17:06.21,Default,,0,0,0,,Titans, go!\NTitans, go!
+Dialogue: 0,0:17:06.29,0:17:07.89,Default,,0,0,0,,Robin has to beat\Nthe bad guy.
+Dialogue: 0,0:17:09.05,0:17:10.53,Default,,0,0,0,,I can't.
+Dialogue: 0,0:17:10.61,0:17:12.61,Default,,0,0,0,,But why can't you?\NYou're Robin!
+Dialogue: 0,0:17:13.09,0:17:14.73,Default,,0,0,0,,Don't you get it?\NLook at me.
+Dialogue: 0,0:17:14.81,0:17:16.45,Default,,0,0,0,,I'll just mess it up again.
+Dialogue: 0,0:17:16.53,0:17:20.21,Default,,0,0,0,,So? I mess up all the time,\Nbut I still try.
+Dialogue: 0,0:17:20.81,0:17:22.21,Default,,0,0,0,,That's how come\Nyou're my hero, Robin.
+Dialogue: 0,0:17:22.29,0:17:25.89,Default,,0,0,0,,Because no matter what,\Nyou always try.
+Dialogue: 0,0:17:29.25,0:17:31.09,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:17:31.17,0:17:33.65,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:17:33.73,0:17:35.61,Default,,0,0,0,,Bam! Yeah!
+Dialogue: 0,0:17:35.69,0:17:37.65,Default,,0,0,0,,Gotcha!\NYeah, take that.
+Dialogue: 0,0:17:37.73,0:17:39.13,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:17:39.21,0:17:40.93,Default,,0,0,0,,Whoa! Huh?
+Dialogue: 0,0:17:41.29,0:17:43.41,Default,,0,0,0,,IJ' Larry fixed the bike NH'
+Dialogue: 0,0:17:44.81,0:17:47.97,Default,,0,0,0,,Yeah and it's the stupidest\Nthing I've ever seen!
+Dialogue: 0,0:17:48.37,0:17:49.81,Default,,0,0,0,,Have you looked\Nin a mirror lately?
+Dialogue: 0,0:17:49.89,0:17:51.65,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:17:51.73,0:17:53.09,Default,,0,0,0,,[Yawns]
+Dialogue: 0,0:17:53.17,0:17:54.69,Default,,0,0,0,,[Qrowls]
+Dialogue: 0,0:17:54.77,0:17:57.21,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:17:57.29,0:17:59.25,Default,,0,0,0,,[Qrowls]
+Dialogue: 0,0:17:59.33,0:18:00.41,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:18:06.25,0:18:07.37,Default,,0,0,0,,[Qrowls]
+Dialogue: 0,0:18:08.61,0:18:09.57,Default,,0,0,0,,{\i1}Olé!{\i0}
+Dialogue: 0,0:18:12.41,0:18:13.37,Default,,0,0,0,,[Zapping]
+Dialogue: 0,0:18:14.81,0:18:15.85,Default,,0,0,0,,[screams]
+Dialogue: 0,0:18:16.65,0:18:19.45,Default,,0,0,0,,[Zapping]
+Dialogue: 0,0:18:21.81,0:18:22.93,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:18:24.05,0:18:25.33,Default,,0,0,0,,Ha! You missed!
+Dialogue: 0,0:18:27.21,0:18:28.29,Default,,0,0,0,,Huh?
+Dialogue: 0,0:18:30.25,0:18:32.09,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:18:34.21,0:18:35.73,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:18:36.89,0:18:38.25,Default,,0,0,0,,[screams]
+Dialogue: 0,0:18:38.33,0:18:39.45,Default,,0,0,0,,[clanking]
+Dialogue: 0,0:18:43.29,0:18:45.13,Default,,0,0,0,,[Qrowls]
+Dialogue: 0,0:18:45.21,0:18:46.37,Default,,0,0,0,,Ha!
+Dialogue: 0,0:18:46.45,0:18:47.41,Default,,0,0,0,,Huh?
+Dialogue: 0,0:18:47.49,0:18:48.85,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:18:48.93,0:18:50.17,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:18:53.85,0:18:56.49,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:18:59.29,0:19:00.77,Default,,0,0,0,,[Johnny]\NYou can't beat me.
+Dialogue: 0,0:19:00.85,0:19:03.97,Default,,0,0,0,,You're just a stupid\Nlittle kid!
+Dialogue: 0,0:19:07.17,0:19:08.73,Default,,0,0,0,,[whooshing]
+Dialogue: 0,0:19:09.17,0:19:10.13,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:19:10.21,0:19:11.97,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:19:12.05,0:19:13.57,Default,,0,0,0,,[thunder rumbles]
+Dialogue: 0,0:19:13.65,0:19:14.61,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:19:14.69,0:19:16.97,Default,,0,0,0,,[Johnny screams]
+Dialogue: 0,0:19:17.93,0:19:19.29,Default,,0,0,0,,[crash]
+Dialogue: 0,0:19:19.37,0:19:20.85,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:19:22.65,0:19:25.21,Default,,0,0,0,,So, Johnny, what's it like\Nhaving your butt kicked
+Dialogue: 0,0:19:25.29,0:19:27.05,Default,,0,0,0,,by a stupid little kid?
+Dialogue: 0,0:19:28.09,0:19:29.69,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:19:29.77,0:19:32.81,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:19:35.57,0:19:37.41,Default,,0,0,0,,[serene music]
+Dialogue: 0,0:19:38.53,0:19:39.49,Default,,0,0,0,,[Cyborg sighs]
+Dialogue: 0,0:19:39.57,0:19:40.77,Default,,0,0,0,,[Cybwg]\NBack to reality.
+Dialogue: 0,0:19:41.13,0:19:44.09,Default,,0,0,0,,Everything looks\Nso joyous and wonderful.
+Dialogue: 0,0:19:44.17,0:19:45.21,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:19:45.29,0:19:47.41,Default,,0,0,0,,Any chance\Nwe could change it back?
+Dialogue: 0,0:19:47.49,0:19:49.97,Default,,0,0,0,,See, Robin?\NWe fixed everything. Yay!
+Dialogue: 0,0:19:50.05,0:19:53.65,Default,,0,0,0,,[speaking backwards]
+Dialogue: 0,0:19:53.97,0:19:56.93,Default,,0,0,0,,Um, that'll just wear off\Nsooner or later.
+Dialogue: 0,0:19:57.01,0:19:59.69,Default,,0,0,0,,Thanks, Larry,\Nbut before you head back home,
+Dialogue: 0,0:19:59.77,0:20:00.85,Default,,0,0,0,,how about fixing my arm?
+Dialogue: 0,0:20:01.21,0:20:03.33,Default,,0,0,0,,Another chance? Really?
+Dialogue: 0,0:20:03.41,0:20:04.77,Default,,0,0,0,,Even though I might mess up?
+Dialogue: 0,0:20:04.85,0:20:06.85,Default,,0,0,0,,Just give it your best shot.
+Dialogue: 0,0:20:07.29,0:20:08.29,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:20:08.37,0:20:09.33,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:20:12.85,0:20:14.89,Default,,0,0,0,,It's perfect.\NLarry, you did it.
+Dialogue: 0,0:20:15.69,0:20:16.65,Default,,0,0,0,,Uh...
+Dialogue: 0,0:20:18.69,0:20:20.13,Default,,0,0,0,,Larry?
+Dialogue: 0,0:20:20.21,0:20:21.29,Default,,0,0,0,,Larry?
+Dialogue: 0,0:20:21.37,0:20:22.45,Default,,0,0,0,,[Larry]\NOops.
+Dialogue: 0,0:20:24.61,0:20:27.41,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:20:35.89,0:20:38.53,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:20:38.61,0:20:40.21,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:20:40.29,0:20:41.37,Default,,0,0,0,,{\i1}H' Let's go IJ'{\i0}
+Dialogue: 0,0:20:41.45,0:20:44.25,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:20:44.33,0:20:45.65,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:20:45.73,0:20:46.97,Default,,0,0,0,,{\i1}H' Let's go IJ'{\i0}
+Dialogue: 0,0:20:47.05,0:20:49.73,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:20:49.81,0:20:51.33,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:20:51.41,0:20:52.85,Default,,0,0,0,,IJ' Let's go NH
